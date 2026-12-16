@@ -170,7 +170,7 @@ bool sendRequest(const char* host, const char* resource) {
   client.print("Connection: close");
   client.println();
 */
-  client.println("GET /json/list.php?lat=48.782307&lng=9.209079&rad=7&sort=price&type=e10&apikey=b53e1dff-49b4-880a-732e-f3cece8aeecf HTTP/1.1");
+  client.println("GET /json/list.php?lat=48.782307&lng=9.209079&rad=7&sort=price&type=e10&apikey=DEIN-API-KEY HTTP/1.1");
   client.println("Host: creativecommons.tankerkoenig.de");
   client.println("Connection: close");
   client.println();
